@@ -1,0 +1,1 @@
+C:\Users\nk7\.m2\repository\org\apache\logging\log4j\log4j-core\2.14.1\log4j-core-2.14.1.jar;C:\Users\nk7\.m2\repository\org\apache\logging\log4j\log4j-api\2.14.1\log4j-api-2.14.1.jar;C:\Users\nk7\.m2\repository\com\unboundid\unboundid-ldapsdk\6.0.3\unboundid-ldapsdk-6.0.3.jar;C:\Users\nk7\.m2\repository\mysql\mysql-connector-java\5.1.35\mysql-connector-java-5.1.35.jar

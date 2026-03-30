@@ -2,7 +2,7 @@
 
 本仓库用于本地调试和学习常见的 Java 反序列化 / JNDI 相关漏洞 PoC。
 
-目前包含（或计划包含）两类实验工程：
+目前包含两类实验工程：
 
 - `fastjson-vul`：Fastjson 反序列化链本地 PoC（JdbcRowSetImpl + JNDI、TemplatesImpl 等）
 - `apache-log4j-poc`（暂存于本地路径，仅代码示例）：Log4j2 JNDI RCE（CVE-2021-44228）本地 PoC
@@ -21,14 +21,12 @@
   - `src/main/java/com/nk7/demo/templates/TemplatesPoc124.java`  
     使用 `TemplatesImpl` + `_bytecodes` 链，通过 Javassist 生成恶意字节码并在类初始化中执行。
 
-- `apache-log4j-poc/`（当前位于本地 `C:\Users\nk7\Downloads\CVE-2021-44228Log4j2资料\log4j-复现代码\apache-log4j-poc`）  
+- `apache-log4j-poc/`  
   演示 Log4j2 2.14.1 中 `${jndi:ldap://...}` 触发的 JNDI RCE：
 
   - `Log4J.java`：`logger.error("${jndi:ldap://127.0.0.1:7912/test}")` 为入口。
   - `LDAPRefServer.java`：使用 UnboundID 起恶意 LDAP，返回带 `javaCodeBase` / `javaFactory=Exploit` 的引用，指向 HTTP 上的 `Exploit.class`。
   - `Exploit.java`：在 `static {}` 中调用 `Runtime.getRuntime().exec("calc")` 作为 RCE 效果演示。
-
-后续可以将 `apache-log4j-poc` 目录移动/复制到本仓库根目录下，使结构完全一致，然后更新本 README 中的路径描述。
 
 ### 环境要求（建议）
 

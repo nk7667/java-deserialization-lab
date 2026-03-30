@@ -1,0 +1,16 @@
+<!--
+<?xml version="1.0" encoding="utf-8" ?>
+<configuration status="info">
+    <appenders>
+        <Console name="Console" target="SYSTEM_OUT">
+            <ThresholdFilter level="info" onMath="ACCEPT" onMismatch="ACCEPT"/>
+            <PatternLayout pattern="%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level %L %M - %msg%xEx%n"/>
+        </Console>
+    </appenders>
+    <loggers>
+        <logger name="log4j" level="info"/>
+        <root level="info">
+            <appender-ref ref="Console"/>
+        </root>
+    </loggers>
+</configuration>-->
