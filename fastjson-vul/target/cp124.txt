@@ -1,0 +1,1 @@
+C:\Users\nk7\.m2\repository\com\alibaba\fastjson\1.2.24\fastjson-1.2.24.jar;C:\Users\nk7\.m2\repository\org\javassist\javassist\3.28.0-GA\javassist-3.28.0-GA.jar;C:\Users\nk7\.m2\repository\org\mybatis\mybatis\3.5.7\mybatis-3.5.7.jar
