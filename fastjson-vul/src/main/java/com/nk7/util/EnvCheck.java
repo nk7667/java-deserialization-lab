@@ -1,4 +1,4 @@
-package com.nk7.demo;
+package com.nk7.util;
 
 import com.alibaba.fastjson.JSON;
 
@@ -9,12 +9,12 @@ import java.util.jar.JarFile;
 import java.util.jar.Manifest;
 
 /**
- * 运行：mvn -q exec:java
- * 或指定主类：mvn -q exec:java -Dexec.mainClass=com.wuya.demo.EnvCheck
+ * 杩愯锛歮vn -q exec:java
+ * 鎴栨寚瀹氫富绫伙細mvn -q exec:java -Dexec.mainClass=com.wuya.demo.EnvCheck
  */
 public class EnvCheck {
     public static void main(String[] args) {
-        System.out.println("=== Fastjson 学习环境自检 ===");
+        System.out.println("=== Fastjson 瀛︿範鐜鑷 ===");
         System.out.println("java.version = " + System.getProperty("java.version"));
         System.out.println("java.home    = " + System.getProperty("java.home"));
         System.out.println("fastjson     = " + resolveFastjsonVersion());
@@ -73,3 +73,4 @@ public class EnvCheck {
         }
     }
 }
+

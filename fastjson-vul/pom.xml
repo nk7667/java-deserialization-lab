@@ -36,6 +36,18 @@
             <artifactId>mybatis</artifactId>
             <version>3.5.7</version>
         </dependency>
+        <!-- 博客 1.2.68：BOMInputStream 链（需 classpath 有 commons-io） -->
+        <dependency>
+            <groupId>commons-io</groupId>
+            <artifactId>commons-io</artifactId>
+            <version>2.6</version>
+        </dependency>
+        <!-- 博客 1.2.68：BCEL 链 -->
+        <dependency>
+            <groupId>org.apache.bcel</groupId>
+            <artifactId>bcel</artifactId>
+            <version>6.5.0</version>
+        </dependency>
     </dependencies>
 
     <profiles>
@@ -94,7 +106,9 @@
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.1.0</version>
                 <configuration>
-                    <mainClass>com.nk7.demo.EnvCheck</mainClass>
+                    <!-- 将这里替换为你想要运行的主类 -->
+                    <!-- <mainClass>com.nk7.util.EnvCheck</mainClass> -->
+                    <mainClass>com.nk7.v1268.Fastjson1268BcelPoc</mainClass>
                 </configuration>
             </plugin>
         </plugins>

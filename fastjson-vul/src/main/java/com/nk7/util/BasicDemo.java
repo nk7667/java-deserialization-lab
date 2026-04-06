@@ -1,4 +1,4 @@
-package com.nk7.demo;
+package com.nk7.util;
 
 import com.alibaba.fastjson.JSON;
 import com.alibaba.fastjson.annotation.JSONField;
@@ -6,7 +6,7 @@ import com.alibaba.fastjson.annotation.JSONType;
 import com.alibaba.fastjson.serializer.SerializerFeature;
 
 /**
- * 对应博客「简单使用」「字段映射」「WriteClassName」基础部分。
+ * 瀵瑰簲鍗氬銆岀畝鍗曚娇鐢ㄣ€嶃€屽瓧娈垫槧灏勩€嶃€學riteClassName銆嶅熀纭€閮ㄥ垎銆?
  */
 public class BasicDemo {
 
@@ -47,3 +47,4 @@ public class BasicDemo {
         }
     }
 }
+

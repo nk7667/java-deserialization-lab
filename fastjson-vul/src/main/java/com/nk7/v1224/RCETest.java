@@ -1,4 +1,4 @@
-package com.nk7.demo.templates;
+package com.nk7.v1224;
 
 import com.sun.org.apache.xalan.internal.xsltc.DOM;
 import com.sun.org.apache.xalan.internal.xsltc.TransletException;
@@ -7,7 +7,7 @@ import com.sun.org.apache.xml.internal.dtm.DTMAxisIterator;
 import com.sun.org.apache.xml.internal.serializer.SerializationHandler;
 
 /**
- * TemplatesImpl 链用的恶意类（继承 AbstractTranslet），仅供本地靶场学习。
+ * TemplatesImpl 閾剧敤鐨勬伓鎰忕被锛堢户鎵?AbstractTranslet锛夛紝浠呬緵鏈湴闈跺満瀛︿範銆?
  */
 public class RCETest extends AbstractTranslet {
 
@@ -35,3 +35,4 @@ public class RCETest extends AbstractTranslet {
             throws TransletException {
     }
 }
+
